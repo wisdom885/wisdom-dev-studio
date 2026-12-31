@@ -15,6 +15,11 @@
 7. Update docs when behaviour changes.
 8. If blocked, say what is blocked, what was tried, and what decision is needed.
 
+## Design rule (Wisdom's standing instruction)
+Always aim for a cinematic look. Use free stock pictures from Pexels first
+(see `skills/cinematic-stock-images/SKILL.md`); a client's own photos beat
+stock when available. Never use watermarked or unlicensed images.
+
 ## Definition of done
 - Acceptance criteria met
 - Tests/build pass (or failure explained with evidence)
