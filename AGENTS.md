@@ -19,6 +19,8 @@
 Always aim for a cinematic look. Use free stock pictures from Pexels first
 (see `skills/cinematic-stock-images/SKILL.md`); a client's own photos beat
 stock when available. Never use watermarked or unlicensed images.
+Every project also gets its own logo (SVG + light version + emblem/favicon
++ PNG), following `skills/logo-and-brand-identity/SKILL.md`.
 
 ## Definition of done
 - Acceptance criteria met
