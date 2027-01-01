@@ -28,3 +28,6 @@ Every project also gets its own logo (SVG + light version + emblem/favicon
 - Code reviewed for bugs and security
 - README/docs updated if needed
 - Wisdom told what changed, in plain language
+
+## 3D design rule
+- Wisdom's standing instruction (2027-01-01): make all projects 3D. Use the `3d-design` skill: tilt cards/tiles, depth layers, glare, 3D buttons and scroll reveals, with reduced-motion and mobile safeguards.
